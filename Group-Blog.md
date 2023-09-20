@@ -5,10 +5,15 @@ This is the first blog post detailing our team and our brainstorming for our cur
 ### The Team
 Our lovely team consists of five bright young minds:
 Firstly we have Trinity, our Art Director and master of the pixels
+
 Rohan, our lead Game Designer and wizard of puzzles
+
 Daniel, our Programmer, and System.out.print("Code King");
+
 Neil, our Programmer, and Resident Language expert
+
 Clinton, our Producer, and narrator of this fine blog.
+
 
 ### Brainstorming
 Despite that quite clear-cut role definition, we have been working very well as a team so far and have all been contributing and mixing our creativity into each other's areas. Our brainstorming began when we were in class, with all of us agreeing that a game that was 'weird' would be cool. we came away from that initial meeting with a desire to create something that was psychological and complex. We all let those ideas seep into our subconscious, which would eventually become the brilliant ideas we came up with on Sunday! Taking advice from Chapter 6 we tried a couple of brainstorming techniques. A couple of people brought pens, paper, dice, and a couple of other things to help us visualize what people were talking about. The room we booked in the stoic Memorial Library also had a whiteboard with horrific markers that we painstakingly made a mind map with as we came up with ideas. After that and doing a quick timed list writing activity we had come up with enough basic concepts to start spitballing and developing our core ideas and themes.
