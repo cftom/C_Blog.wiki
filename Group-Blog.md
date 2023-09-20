@@ -13,7 +13,7 @@ Daniel, our Programmer, and System.out.print("Code King");
 
 Neil, our Programmer, and Resident Language expert
 
-Clinton, our Producer, and narrator of this fine blog.
+Clinton, our Producer, and narrator of this fine blog
 
 
 ### Brainstorming
