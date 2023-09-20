@@ -4,6 +4,7 @@ This is the first blog post detailing our team and our brainstorming for our cur
 
 ### The Team
 Our lovely team consists of five bright young minds:
+
 Firstly we have Trinity, our Art Director and master of the pixels
 
 Rohan, our lead Game Designer and wizard of puzzles
