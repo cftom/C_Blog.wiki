@@ -25,3 +25,17 @@ As the title "The Language Project" would infer, the core mechanic of the game i
 ### Stray Ideas
 We still have some ideas floating around that can serve as backup plans or "game juice" to buff up the game at a later point. We threw around the concept of having a trippy/psychedelic art style or theme that could potentially still be used somewhere. Also, we have talked about perhaps perspective being a core idea, with both the perspective that language gives you and literal perspective shifts using a combination of 2D and 3D images in a 3D unity space. We have also gone back and forth on whether the player will have an in-game notebook that can store the meanings of words once found, or if the player will have to mark stuff down outside of the computer.
 
+
+# Week Three: Prototyping and Problem-solving
+Hello again loyal readers! Welcome back to the most influential (and honest) blog in all of gaming history!! This week our main assignment was creating a prototype of our game idea which went exactly as expected.
+
+###The Prototype
+Our prototype went exactly as expected because we knew exactly what we were expected to do! In all honestly though it was quite a smooth creation. Our game fits quite well into a paper form because the main element, having conversations, is a concept that is quite easy to do when you get humans involved.  Our main interface is modeled after one of the activities in Duolingo, which is a language learning app. (keep scrolling) 
+![image](https://github.com/cftom/C_Blog/assets/144975169/7a62435b-910f-458d-a48a-b8f02ed800a5)
+The player would drag word from amoungst the ones they knew to form scentences. However, instead of matching what the other person had to say, you would be free to construct whatever scentence you want. We will return to this concept later in the Troubles section.
+We translated the mechanic of having players drag words they know into sentences into paper by creating multiple coppies of each word as physical tokens. The tokens themself have different shapes based on the different grammar patterns that they represent. (scentence about what each one means). (insert picture). 
+
+Next we had to decide on the symbols that would go onto the tokens. We debated for a while wiether to have the symbols be linguisticly complex, meaning that the symbols would have and element within them that put them into a category such as places or colors. This idea arose partially from the "pang" system in chinese, in which various "pangs" carry connotations that can help decifer characters even when the meaning is not known. Ultimately though, we decided to put basically random symbols on the prototype, as it would help remove a variable from the playtesting. We mainly want to look for how easily people are solving the puzzles, and which leaps of logic they make most easily.
+
+After figureing out the meathod of interaction the rest of the prototype was swiflty created. The rooms that the player could move around in were made of paper with notable features such as doors, windows, and NPCs having little popup stands. The NPC dialouge responses for each character were consolidated onto a sheet of paper that will be the "GM sheeet" for the prototype. With all of this created, we had our prototype ready to roll.
+
