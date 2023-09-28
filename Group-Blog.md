@@ -53,6 +53,11 @@ I of course have been doing administration. What that actually means is ranting 
 
 ### Tidbits and Scraps
 This is the special bonus section where you get to see some of the more experimental ideas and wacky things, along with anything else I deem appropriate. Like this cat picture.
+
+
+
+
+
 ![image](https://github.com/cftom/C_Blog/assets/144975169/81a3219f-d0ba-4c90-bf8b-d5ce76f05fb0)
 Anyway, the first tidbit is hats! We want some characters to only help the little player if they are wearing the correct hat. This would be a fun way to add flavor to the game and would also explain why certain characters will take orders from a small child they have never seen before. This would also be a nice Castlevania-style lock and key system that would be slightly hidden from the player.
 Items- We have been going back and forth about if we want the character to be able to pick up items. The pros would be that we could create a wider variety of puzzles and do cool stuff. The cons would be that it might distract from the conversational core of the game, and introduce awkward questions like "Well why can't I just open this door myself". 
