@@ -29,7 +29,7 @@ We still have some ideas floating around that can serve as backup plans or "game
 # Week Three: Prototyping and Problem-solving
 Hello again loyal readers! Welcome back to the most influential (and honest) blog in all of gaming history!! This week our main assignment was creating a prototype of our game idea which went exactly as expected.
 
-###The Prototype
+### The Prototype
 Our prototype went exactly as expected because we knew exactly what we were expected to do! In all honestly though it was quite a smooth creation. Our game fits quite well into a paper form because the main element, having conversations, is a concept that is quite easy to do when you get humans involved.  Our main interface is modeled after one of the activities in Duolingo, which is a language learning app. (keep scrolling) 
 ![image](https://github.com/cftom/C_Blog/assets/144975169/7a62435b-910f-458d-a48a-b8f02ed800a5)
 The player would drag word from amoungst the ones they knew to form scentences. However, instead of matching what the other person had to say, you would be free to construct whatever scentence you want. We will return to this concept later in the Troubles section.
@@ -38,4 +38,20 @@ We translated the mechanic of having players drag words they know into sentences
 Next we had to decide on the symbols that would go onto the tokens. We debated for a while wiether to have the symbols be linguisticly complex, meaning that the symbols would have and element within them that put them into a category such as places or colors. This idea arose partially from the "pang" system in chinese, in which various "pangs" carry connotations that can help decifer characters even when the meaning is not known. Ultimately though, we decided to put basically random symbols on the prototype, as it would help remove a variable from the playtesting. We mainly want to look for how easily people are solving the puzzles, and which leaps of logic they make most easily.
 
 After figureing out the meathod of interaction the rest of the prototype was swiflty created. The rooms that the player could move around in were made of paper with notable features such as doors, windows, and NPCs having little popup stands. The NPC dialouge responses for each character were consolidated onto a sheet of paper that will be the "GM sheeet" for the prototype. With all of this created, we had our prototype ready to roll.
+
+### Troubles
+Despite the title things are going qutie well. this section is where I will outline the various problems we are working on, disagreements in creative direction, worries, anxieties, and general malaise. In short, Troubles. Currently, or main pressing trouble is how we are going to onboard players to words without giving them a starter word of sorts. There is also debate about if we need to do this, or if we can simply give players a couple of starter words that they can expand on. Our worry is that the puzzles we have created as starter puzzles are too difficult, and do a poor job of teaching the basic words that we are trying to teach the player. 'make simpler puzzles' you might flippantly declare. The problem with that is, there is a fine line between playing a game about learning a fake language and simply playing duolingo with pixels. We want the starting puzzles to be engaging while not complex, simple without boring the player. Hopefully more playtesting will clear this up.
+
+### Forward
+As the producer I have burined the schedule into my sleep deprived brain, and thus know that we have very few weeks left in this project. Therefore, I have encouraged people to begin working ahead past the requirements set for this week, with positive results. Daniel has begun working with unity and has created an environment where the main character can move around. This sort of work is great because no matter our creative direction it will be used.  
+![image](https://github.com/cftom/C_Blog/assets/144975169/e749e53f-0ca0-4edf-9a2b-06a85e092d50)
+Trinity has also created a model for our main character, who's gender, age, and other various tiny details have yet to be worked out. They are lovely though! Or maybe they are fearsome.  (insert image)
+Rohan has polished up our puzzles and has been working on a google sheet that we will be able to house puzzles in the future, as most of them need various responses to various inputs.
+Neil:
+
+### Tidbits and Scraps
+This is the special bonus section where you get to see some of the more experimental ideas and wacky things, along with anything else I deem apropriate. Like this cat picture.
+![image](https://github.com/cftom/C_Blog/assets/144975169/81a3219f-d0ba-4c90-bf8b-d5ce76f05fb0)
+Anyway the first tidbit is hats! We want some characters to only help the little player if they are wearing the correct hat. This would be a fun way to add flavor to the game and would also explain why certian characters will take orders from a small child they have never seen before. This would also be a nice castlevania style lock and key system that would be slightly hidden from the player.
+Items- We have been going back and forth about if we want the character to be able to pick up items. The pros would be that we could create a wider variety of puzzles and do cool stuff. The cons would be that it might distract from the conversational core of the game, and intorduce aquard questions like "well why can't I just open this door myself".
 
