@@ -82,7 +82,9 @@ Daniel has been working on the drag-and-drop system for the words, and should ho
 Rohan has designed three new puzzles, all of which are of intermediate difficulty.https://cdn.discordapp.com/attachments/1153068286234337431/1159297290322841660/IMG_2046.jpg?ex=653082bc&is=651e0dbc&hm=48ff6102e681fd1ff3376454a8244d747421178056810cc935e1a3f46c4b419d&
 https://cdn.discordapp.com/attachments/1153068286234337431/1159297281086992454/IMG_2047.jpg?ex=653082ba&is=651e0dba&hm=1d6e9986170d445973b4d895913f77ec5388a0266f80ad8b1b2e692cf6299745&
 Clinton is at the moment writing these very words, as well as planning incremental goals that we can hit. In case we are too ambitious in any area, I have been working on setting multiple goals for the art, puzzles, level, and worldbuilding to make sure we have a minimum viable product by the end of the semester.
-This is the link to the Game Design Document: [Link](https://docs.google.com/document/d/1JvM_o3xmI0qPe-mBxm_HxWkAdcYNCmJiMqJUeCgEptA/edit) 
+
 
 ### Tidbits and Scraps
 Whew, that was a lot. Good job for making it to the end. More you say? Very well, we have been thinking about how many words should be in the game in total. Too many would be difficult to implement, but gives us a lot of room to create puzzles. Making it a smaller pool might be easier to implement but could make the puzzles feel repetitive if we are not careful. We have also been thinking about the differences between "building on stuff" puzzles and "teaching stuff" puzzles. We want to make sure that we don't just teach words in one puzzle to never be used again, so we need to create some "building on stuff" puzzles. We don't want too many of them though, so we will have to mix in "teaching stuff puzzles" at the right rate. Anyway, goodbye, and thanks for all the fish.
+
+# This is the link to the Game Design Document: [Link](https://docs.google.com/document/d/1JvM_o3xmI0qPe-mBxm_HxWkAdcYNCmJiMqJUeCgEptA/edit) 
