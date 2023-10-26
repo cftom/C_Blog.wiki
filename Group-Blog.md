@@ -161,8 +161,12 @@ All of this information is extremely valuable to us as we move on, especially as
 Our coders Neil and Daniel have been continuing the highly valued and much appreciated work of turning all of our ideas into actual code! That makes stuff move and function! Like a real video game! Neil has been working tirelessly on our dialogue system, which is now working, and in the process of being debugged (everyone say hooray, Neil!). Players are now able to drag words from their inventory in their notebook into their speech bubble to speak to NPCs, and NPCs are responding to their speech appropriately, thanks to the .txt file he set up last week. This .txt file can also be edited by anyone, regardless of coding knowledge, which is a major milestone and will make digitalizing future puzzles much easier.
 Daniel has been working on the logistics of this drag-and-drop system, and has set up a scroll bar for the player's notebook, so they can easily peruse their ever-growing list of known words. He also coded the logic for text bubble placement, to ensure the game looks clean and understandable for our players.
 
+[We even have a video to show off our dialogue system!](https://drive.google.com/file/d/1nFtRx7cocN1S3r3-st6AoFyj2b-moxyE/view?usp=sharing)
+*When Neil refers to actions the characters are taking, this is being shown onscreen, but capture didn't show it, such as "Sally points to the window"
+
 Our artist (yours truly) has been working on on the character sprite for our protagonist Loqui's dear old dad Gneff, and she also made a tilemap room for our first puzzle to take place in! That's right, our puzzle will no longer take place in the vacuum of space and instead happen in a mostly-empty room. Please hold your applause.
 This room includes a window! That opens! And closes!
+
 ![](https://media.discordapp.net/attachments/1151962664474525899/1166946437234425886/image.png?ex=654c568f&is=6539e18f&hm=878aceba2fd8bc68332e0519f400aced8e52e34cdcd2f78ea53c1a76c44dd514&=&width=708&height=357)
 ![](https://media.discordapp.net/attachments/1151962664474525899/1166946336264962138/image.png?ex=654c5677&is=6539e177&hm=0f06bf82fee1c03b83f67dbdbedcb7bfd4c64d81aa7b81a2897b7f963e849641&=&width=724&height=355)
 
