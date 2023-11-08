@@ -195,4 +195,11 @@ Yes! Adin came to our aid and saved a brave yet foolish plan. He was the one out
 Yes, it marches. Forward, ever forward. Bringing the desolation with it. What marches? Time. What does it bring? The MINIMUM VIABLE PRODUCT.
 
 ### Bits and Bops
-Having Trinity write the blog made me appreciate how much I enjoy writing it. Despite putting it off till the last minute every time. Anyway, it's good to be back sending you those positive vibes along the radio waves. You're tuned into TLP 102.5 on your FM dial!!!!! Don't forget, we have our annual blood drive coming up! Hopefully, someone can beat Niel's high score of 12 pedestrians, and win that 15$ gift card to Panera. 
+Having Trinity write the blog made me appreciate how much I enjoy writing it. Despite putting it off till the last minute every time. Anyway, it's good to be back sending you those positive vibes along the radio waves. You're tuned into TLP 102.5 on your FM dial!!!!! Don't forget, we have our annual blood drive coming up! Hopefully, someone can beat Niel's high score of 12 pedestrians, and win that 15$ gift card to Panera.
+
+# Week 9, MVP
+This past week we have made excellent progress and truly moved the game from a program with aspirations to a game with bugs. We have made dramatic progress in many areas, so I'm going to switch up the format and give updates based on roles.
+
+### Art
+The art has taken leaps and bounds this week, with Trinity making some excellent upgrades. The first I would like to highlight is the book.![](https://cdn.discordapp.com/attachments/1151962884897767548/1171580856817696778/notebook-full-morebeaten.png?ex=655d32b3&is=654abdb3&hm=ce55572054ac2e8723cb3d86312a7c629104fc3106a8f303df92968304f0b89a&)
+Some of our playtesters were getting confused about what the book was, as before it was a bit ambiguous. (ignore the bugs) ![](https://cdn.discordapp.com/attachments/1151962884897767548/1171587445310111774/image.png?ex=655d38d6&is=654ac3d6&hm=c614182e623fabe8dc387d19bdf262d675fb39f67656fde6d513b9dfe1f383db&)
