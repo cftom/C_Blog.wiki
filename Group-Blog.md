@@ -223,3 +223,5 @@ My real task has been managing scope and making sure that the team does not burn
 
 ### A singular scrap
 If you have noticed that the blog is a little more dry than usual, you can blame Pfizer. I got both of my vaccines yesterday, and they seem to be attacking the creative part of my brain, along with my throat. Perhaps it is the microchip turning me into a cyborg. See you loyal fans next week, and don't forget to buy more of my merch.
+
+# https://creativename72.itch.io/decypher
