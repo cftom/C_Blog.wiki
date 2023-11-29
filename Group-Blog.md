@@ -244,3 +244,9 @@ Trinity has been hard at work creating the house, based off of some of the housi
 Rohan has been hard at work implementing the puzzles that have been created, with (if I am correct) 2 of them currently in progress. He has also been sick this week, so we had to bring him in virtually to our Sunday meeting, which actually worked quite well. We all hope he feels better.
 ### Looking forward
 I am slightly concerned about the pace at which the art is being created, but I have also learned that our group works well in burst rest cycles, with unexpectedly large jumps happening every once in a while. Most of the primary mechanics have been created, which is going to make it easier on the programmers from here on out. I have also told the group not to work during thanksgiving break, because if they feel similar to how I do, they need a break.
+
+# Daniel- Programmer
+# Trinity- Artist
+# Neil-Programmer
+# Rohan- Game Designer
+# Clinton-Producer
