@@ -246,6 +246,24 @@ Rohan has been hard at work implementing the puzzles that have been created, wit
 I am slightly concerned about the pace at which the art is being created, but I have also learned that our group works well in burst rest cycles, with unexpectedly large jumps happening every once in a while. Most of the primary mechanics have been created, which is going to make it easier on the programmers from here on out. I have also told the group not to work during thanksgiving break, because if they feel similar to how I do, they need a break.
 
 # Daniel- Programmer
+Each member of the team should write and publish a post to the group blog about their role on the project, challenges they've faced, progress they've made, etc. Talk about tools you've used, share pictures, etc. The post should be at least 1000 words plus pictures. (Even if multiple members have the same role title, their contributions, challenges, etc. were different, and they should write separate blog posts.)
+
+
+What was your role on the project?
+I was a programmer for our project, and mainly focused on some of the initial foundations of our game systems, and have been the main person designing and implementing our UI. Towards the end of our project I will be implementing pieces of the beginning and end game, mostly consisting of little story events.
+
+What were your personal goals?
+My personal goals for this project were to get a quality resume piece. I am looking to work in the games industry, and am putting in lots of effort to make myself a valuable asset, so it is fairly important to me that this project works out well.
+
+What are 2-3 challenges you've faced so far, and how did you handle them?
+One of my biggest challenges has been managing the work load for this game, while also working on a separate game. This semester has been a very good learning experience on how much I can actually do at any given time. I also have found it difficult to judge when our scope is too large, and this has ended up causing a large number of last minute cuts. 
+
+What work do you have left to do for the finished game?
+
+What else do you wish you could do if you had more time, resources, or help for the project?
+
+What is the biggest lesson you've learned from working on this project?
+
 # Trinity- Artist
 # Neil-Programmer
 # Rohan- Game Designer
