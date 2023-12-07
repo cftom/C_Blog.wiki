@@ -1,3 +1,5 @@
+# Link to Game Design Document: [Click Me](https://docs.google.com/document/d/1JvM_o3xmI0qPe-mBxm_HxWkAdcYNCmJiMqJUeCgEptA/edit?usp=sharing)
+# Link to Game:[Click Me](https://creativename72.itch.io/decypher)
 # Week Two Meeting Overview 9-17-23
 Hello to our extremely small readership! (I'm looking at you Prof)
 This is the first blog post detailing our team and our brainstorming for our currently unnamed games project. Our current placeholder title is "The Language Project" which I will be referring to as TLP to save a minuscule amount of time!
@@ -383,7 +385,7 @@ The coders have been plugging away with their respective tasks. Daniel is in cha
 
 ### Art and GDD
 Trinity has been hard at work, quite literally. Recently she got a full-time job as a writer, which is no mean feat! Despite that, she still is producing art for the game, which is really rounding out the first room, the house. We have compiled a list of things that need to be made and the priority of each thing, and given it to her so that she can operate more on her own schedule. We have had to add things to the list a couple of times, which is understandably annoying, but overall the art production is going well.
-Rohan has been updating the Game Design Document, along with creating a video for the upcoming pitch presentation. The video should hopefully keep people's atrophied attention spans captive while we wax lyrical about the magnificence that is our game. The game design document has been helpful throughout the class to show what the final decision made about different topics, but had gotten slightly neglected towards the end of the project, as we were much more honed in as a team on what we needed to do. 
+Rohan has been updating the Game Design Document, along with creating a video for the upcoming pitch presentation. The video should hopefully keep people's atrophied attention spans captive while we wax lyrical about the magnificence that is our game. The game design document has been helpful throughout the class to show what the final decision made about different topics, but had gotten slightly neglected towards the end of the project, as we were much more honed in as a team on what we needed to do. The link is right [Here](https://docs.google.com/document/d/1JvM_o3xmI0qPe-mBxm_HxWkAdcYNCmJiMqJUeCgEptA/edit?usp=sharing) and at the top of the blog with its own header for ease of access.
 
 ### Final tidbits
 We have been having a bit of disagreement about when we want to declare our final due date to be, with some people favoring getting it out of the way, and others wanting to be able to focus on the game after the majority of their finals are over. We will probably come to some sort of middle ground, which is never really a bad thing. 
